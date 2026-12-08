@@ -1,4 +1,4 @@
-# Stock package version: Sony/XQ-AT51/XQ-AT51:10/58.0.A.3.214/058000A003021402854466984:user/release-keys
+# Stock package version: Sony/XQ-AQ62/XQ-AQ62:10/58.0.A.24.65/058000A024006501396226921:user/release-keys
 
 # ACDB
 vendor/etc/acdbdata/Sony_edo_Handset_cal.acdb
@@ -631,7 +631,7 @@ vendor/camera/version.dat
 vendor/lib64/camera/com.sony.sensormodule.eiger_imx363.bin
 vendor/lib64/camera/com.sony.sensormodule.eiger_imx557.bin
 vendor/lib64/camera/com.sony.sensormodule.eiger_s5k3t2.bin
-vendor/lib64/camera/com.sony.sensormodule.icarus_imx316.bin
+vendor/lib64/camera/com.sony.sensormodule.icarus_imx316_204.bin
 vendor/lib64/libsomc_thermal.so
 
 # Charger

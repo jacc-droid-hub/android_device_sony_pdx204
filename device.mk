@@ -22,6 +22,9 @@
 # definition file).
 #
 
+# GPIO/LDO vibrator motor (drivers/semc/ldo_vibrator) instead of QTI haptics
+TARGET_USES_LDO_VIBRATOR := true
+
 # Inherit from sony edo-common
 $(call inherit-product, device/sony/edo-common/edo.mk)
 
@@ -42,16 +45,20 @@ DEVICE_PACKAGE_OVERLAYS += \
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/libhdr_somc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/libhdr_somc.xml
 
+# Init
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/rootdir/etc/init.pdx204.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.pdx204.rc
+
 # Input
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/keylayout/gpio-keys.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/gpio-keys.kl
 
 # Inherit from vendor blobs
-$(call inherit-product, vendor/sony/pdx203/pdx203-vendor.mk)
+$(call inherit-product, vendor/sony/pdx204/pdx204-vendor.mk)
 
 # Sony product name, as on stock (read by nv_updater)
 PRODUCT_PROPERTY_OVERRIDES += \
-    vendor.somc.syscore.product.name=pdx203
+    vendor.somc.syscore.product.name=pdx204
 
 # XperiaParts charge profile: FG aging profiles 0 (4400 mV) .. 5 (4200 mV)
 PRODUCT_PROPERTY_OVERRIDES += \
@@ -62,5 +69,5 @@ PRODUCT_PROPERTY_OVERRIDES += \
     ro.vendor.xperiaparts.stock_density=420 \
     ro.vendor.xperiaparts.extra_densities=300,340 \
     ro.vendor.recovery.usb.vid=0x0FCE \
-    ro.vendor.recovery.usb.adb.pid=0x320D \
-    ro.vendor.usb.pid_suffix=20D
+    ro.vendor.recovery.usb.adb.pid=0x320F \
+    ro.vendor.usb.pid_suffix=20F
