@@ -25,6 +25,10 @@
 # GPIO/LDO vibrator motor (drivers/semc/ldo_vibrator) instead of QTI haptics
 TARGET_USES_LDO_VIBRATOR := true
 
+# Input: edo-common's layout plus the FUNCTION key. Before edo.mk so it wins over the common copy.
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/keylayout/gpio-keys.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/gpio-keys.kl
+
 # Inherit from sony edo-common
 $(call inherit-product, device/sony/edo-common/edo.mk)
 
@@ -48,10 +52,6 @@ PRODUCT_COPY_FILES += \
 # Init
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/rootdir/etc/init.pdx204.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.pdx204.rc
-
-# Input
-PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/keylayout/gpio-keys.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/gpio-keys.kl
 
 # Inherit from vendor blobs
 $(call inherit-product, vendor/sony/pdx204/pdx204-vendor.mk)
