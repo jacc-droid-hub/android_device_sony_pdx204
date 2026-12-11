@@ -1,0 +1,15 @@
+# Sony product name, as on stock (read by nv_updater)
+vendor.somc.syscore.product.name=pdx204
+
+# Recovery adb/sideload USB IDs: Sony's, as Android uses (see bootable/recovery etc/init.rc)
+ro.vendor.recovery.usb.vid=0x0FCE
+ro.vendor.recovery.usb.adb.pid=0x320F
+
+# Sony USB product ID suffix (0x<mode>20F): edo-common's USB configs and XperiaParts USB
+# mass storage build their product IDs from it
+ro.vendor.usb.pid_suffix=20F
+
+# XperiaParts: stock screen density (Display density switch, stock-size unlock pattern) and
+# extra choices offered next to it
+ro.vendor.xperiaparts.stock_density=420
+ro.vendor.xperiaparts.extra_densities=300,340

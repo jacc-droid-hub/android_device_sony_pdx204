@@ -55,15 +55,3 @@ PRODUCT_COPY_FILES += \
 
 # Inherit from vendor blobs
 $(call inherit-product, vendor/sony/pdx204/pdx204-vendor.mk)
-
-# Sony product name, as on stock (read by nv_updater)
-PRODUCT_PROPERTY_OVERRIDES += \
-    vendor.somc.syscore.product.name=pdx204
-
-# XperiaParts screen densities, recovery and USB IDs
-PRODUCT_PROPERTY_OVERRIDES += \
-    ro.vendor.xperiaparts.stock_density=420 \
-    ro.vendor.xperiaparts.extra_densities=300,340 \
-    ro.vendor.recovery.usb.vid=0x0FCE \
-    ro.vendor.recovery.usb.adb.pid=0x320F \
-    ro.vendor.usb.pid_suffix=20F
