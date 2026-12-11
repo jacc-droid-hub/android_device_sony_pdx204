@@ -9,7 +9,8 @@ ro.vendor.recovery.usb.adb.pid=0x320F
 # mass storage build their product IDs from it
 ro.vendor.usb.pid_suffix=20F
 
-# XperiaParts: stock screen density (Display density switch, stock-size unlock pattern) and
-# extra choices offered next to it
+# XperiaParts: stock screen density (Display density switch, stock-size unlock pattern)
 ro.vendor.xperiaparts.stock_density=420
+# No panel_density: at the 1096x2560 it runs, the panel (~428 ppi) is the stock density
+# XperiaParts: plain extra choices around the compact density (320)
 ro.vendor.xperiaparts.extra_densities=300,340
