@@ -1,15 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- The Xperia PRO's front (75 x 171 mm, 6.5" 21:9 screen), for the phone
-     pictures in Resurrection tools; generated from the phone's measurements -->
+     pictures in Resurrection tools; generated from the phone's measurements.
+     On its side, the top at the left -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="750dp"
-    android:height="1710dp"
-    android:viewportWidth="750.0"
-    android:viewportHeight="1710.0">
-  <path
-      android:fillColor="#323232"
-      android:pathData="M50.0,0.0h650.0a50.0,50.0 0,0 1,50.0,50.0v1610.0a50.0,50.0 0,0 1,-50.0,50.0h-650.0a50.0,50.0 0,0 1,-50.0,-50.0v-1610.0a50.0,50.0 0,0 1,50.0,-50.0z"/>
-  <path
-      android:fillColor="#111111"
-      android:pathData="M79.8,96.2h590.4a30.0,30.0 0,0 1,30.0,30.0v1457.5a30.0,30.0 0,0 1,-30.0,30.0h-590.4a30.0,30.0 0,0 1,-30.0,-30.0v-1457.5a30.0,30.0 0,0 1,30.0,-30.0z"/>
+    android:width="1710dp"
+    android:height="750dp"
+    android:viewportWidth="1710.0"
+    android:viewportHeight="750.0">
+  <group android:translateY="750.0" android:rotation="-90">
+    <path
+        android:fillColor="#323232"
+        android:pathData="M50.0,0.0h650.0a50.0,50.0 0,0 1,50.0,50.0v1610.0a50.0,50.0 0,0 1,-50.0,50.0h-650.0a50.0,50.0 0,0 1,-50.0,-50.0v-1610.0a50.0,50.0 0,0 1,50.0,-50.0z"/>
+    <path
+        android:fillColor="#111111"
+        android:pathData="M79.8,96.2h590.4a30.0,30.0 0,0 1,30.0,30.0v1457.5a30.0,30.0 0,0 1,-30.0,30.0h-590.4a30.0,30.0 0,0 1,-30.0,-30.0v-1457.5a30.0,30.0 0,0 1,30.0,-30.0z"/>
+    <path
+        android:strokeColor="#111111"
+        android:strokeWidth="12.0"
+        android:strokeLineCap="round"
+        android:pathData="M325.0,48.1h100.0"/>
+  </group>
 </vector>
